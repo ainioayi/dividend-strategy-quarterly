@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-26",
-  "requested_as_of": "2026-11-28",
-  "generated_at": "2026-11-29T07:50:28.283394+00:00",
+  "as_of": "2026-11-27",
+  "requested_as_of": "2026-11-29",
+  "generated_at": "2026-11-30T08:51:46.835171+00:00",
   "parameters": {
     "base_date": "2004-12-31",
     "cooldown_sessions": 126
   },
   "source_dates": {
     "stock_as_of": "2026-11-27",
-    "bond_as_of": "2026-11-26",
-    "checked_at": "2026-11-29T07:50:27.746590+00:00"
+    "bond_as_of": "2026-11-27",
+    "checked_at": "2026-11-30T08:51:46.433025+00:00"
   },
   "chart": {
     "dates": [
@@ -5332,7 +5332,8 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-27"
     ],
     "stock": [
       1000.0,
@@ -10653,7 +10654,8 @@
       5961.59,
       5969.92,
       5871.67,
-      5875.25
+      5875.25,
+      6120.39
     ],
     "bond": [
       1000.0,
@@ -15974,7 +15976,8 @@
       4953.916601714731,
       4952.747466874513,
       4927.318784099766,
-      4924.201091192517
+      4924.201091192517,
+      4967.653936087295
     ]
   },
   "crossings": [
@@ -16381,7 +16384,7 @@
       "stock_code": "H00300.CSI",
       "status": "applied",
       "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-      "last_success_at": "2026-11-29T07:50:25.378624+00:00"
+      "last_success_at": "2026-11-30T08:51:43.975178+00:00"
     },
     "historical_availability_verified": false,
     "can_issue_buy_signal": false,
@@ -16394,10 +16397,10 @@
   },
   "audit": {
     "parameters_sha256": "629567642adabc4d9c1df5db5ca10f945b1abfd8394ed4ff8e1b2ead21dc7b88",
-    "manifest_sha256": "0ab3103692575797650950edaa6706935b229dd93526ca6d9080bada41c63282",
+    "manifest_sha256": "da643bf106bd9c7362629529b5185b16e9aee8ac83e14d58b9be0b0c2942e929",
     "input_sha256": {
       "stock.csv": "9a93c7235c1184778394b1274427c603adb14ded64d83091565ffaf5423ed831",
-      "bond.csv": "4db1ab6451d67115055b32d139952294e1e05cabdea72ae9b791d1351f5c0633"
+      "bond.csv": "99d44378cf32db9a64afd4758a6d8b478b4a197e42cbc213f7a168a282b23f18"
     },
     "missing_bond_dates": [
       "2026-05-18",
