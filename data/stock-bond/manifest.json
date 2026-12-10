@@ -1,14 +1,14 @@
 {
-  "requested_as_of": "2026-12-09",
-  "downloaded_at_utc": "2026-12-10T01:39:18.679888+00:00",
+  "requested_as_of": "2026-12-10",
+  "downloaded_at_utc": "2026-12-10T14:45:00.327507+00:00",
   "base_date": "2004-12-31",
   "stock": {
     "code": "H00300.CSI",
     "basis": "官方全收益收盘点位",
-    "rows": 5328,
+    "rows": 5329,
     "first": "2004-12-31",
-    "last": "2026-12-09",
-    "official_as_of": "2026-12-09"
+    "last": "2026-12-10",
+    "official_as_of": "2026-12-10"
   },
   "bond": {
     "code": "885007.WI",
@@ -25,19 +25,19 @@
   "sources": [
     {
       "file": "h00300-raw.json.gz",
-      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00300&startDate=20041231&endDate=20261209",
+      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00300&startDate=20041231&endDate=20261210",
       "method": "GET",
       "body": null,
-      "raw_sha256": "eb3aef19e7299569982c5aa616a40876c3ffe725e972bd6b486889266fed1af8",
-      "file_sha256": "f8a14528862afe82d1ee0f536627be0d561ca69412d3916b70644a87f4cbc410"
+      "raw_sha256": "561b17fcc003adeeceba96bfd4c6b919b446560ed842992a32db0d23d41e8284",
+      "file_sha256": "95c3e53a44f9ee19d1537d2ab80a9584cbd32349c1d77a098c0da5ba25a8f640"
     },
     {
       "file": "000300-raw.json.gz",
-      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20041231&endDate=20261209",
+      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20041231&endDate=20261210",
       "method": "GET",
       "body": null,
-      "raw_sha256": "6814882d367bee054f9852aab4c7c639f9776691005dd06fe40c3cba772abba7",
-      "file_sha256": "e17b27dd867b211f4e115021a8e7c6b599e955801ac3536f99b2639212a3fcbd"
+      "raw_sha256": "4a35510552c367dcd8cdad849a4dc2b0326f1ec4afcb806badcc8699e3f8b37b",
+      "file_sha256": "0ba264385f8c11861e4e2ecb76eb157443f778481620ba2ea9eeb6a3cd306596"
     },
     {
       "file": "tushare-h00300-raw.json.gz",
@@ -47,13 +47,13 @@
         "api_name": "index_daily",
         "params": {
           "ts_code": "H00300.CSI",
-          "start_date": "20261209",
-          "end_date": "20261209"
+          "start_date": "20261210",
+          "end_date": "20261210"
         },
         "fields": "ts_code,trade_date,close"
       },
-      "raw_sha256": "2dc1fa6223cf6e83f6cd4603fbb58df8fec6183738ae8e5d28a1b0b9b4af762b",
-      "file_sha256": "5601933854322eab0bd8bf1a8a940e6ae0044155f92c07ad45bb8b3eb4bf83a6"
+      "raw_sha256": "0a3b5029fec04d97f465e94cba91e0406809d94bd8ed43b02b1fac627b3ca75b",
+      "file_sha256": "fd52398730ea4eddb624bfecadbf7ea96f63a2ed786ba90492e3bad1973df900"
     },
     {
       "file": "tushare-calendar-raw.json.gz",
@@ -63,13 +63,13 @@
         "api_name": "trade_cal",
         "params": {
           "exchange": "SSE",
-          "start_date": "20261209",
-          "end_date": "20261209"
+          "start_date": "20261210",
+          "end_date": "20261210"
         },
         "fields": "exchange,cal_date,is_open"
       },
-      "raw_sha256": "83696c8d118fb94d8e709a02573803ebcdc26b1762254a11d6469186faaff9f4",
-      "file_sha256": "82f897729032f5e87bf9e80f1a613422131a58882ffa0e6e1d8c839b4434cef2"
+      "raw_sha256": "c45f3890d778b11aec83c7275a321a971b53691dee2e79ee03f83ad1fd8b7a59",
+      "file_sha256": "3f903613e3182cec73549dbd362052d63ebdf03719ca60508e68fae3ab16e174"
     },
     {
       "file": "885007-basic-raw.json.gz",
@@ -83,8 +83,8 @@
         "version": "2.5.9",
         "ss": ""
       },
-      "raw_sha256": "798f637e114830b11ffce8ccba89560108fff53a9fdc594f5db072f57704a5e9",
-      "file_sha256": "eea1773f6e4032de8f152e550cb1c6642005f5cdbdc0913f387de2038a61b840"
+      "raw_sha256": "c948af17029a0643d1beeca862592563f92f60cd49e6b9d882780bf566afb5d5",
+      "file_sha256": "db9263848442c852a6231a9757d9bb62e23d59a36d35d9a7c547c0f081b91bb1"
     },
     {
       "file": "885007-raw.json.gz",
@@ -108,7 +108,7 @@
     }
   ],
   "normalized_sha256": {
-    "stock.csv": "aeb1f7a8aa16144615cdf8170485aad8329a3ef700bb481e317887f80de82aa3",
+    "stock.csv": "79e9996220871c6d6aa30356e6a86db219bfebf0acd860dd460746346d70ce02",
     "bond.csv": "4e1adf0cc2e49d63b1c46b54c1f2089de698440bf70893d818cb70eae876be22"
   },
   "stock_supplement": {
@@ -116,6 +116,6 @@
     "stock_code": "H00300.CSI",
     "status": "applied",
     "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-    "last_success_at": "2026-12-10T01:39:16.201775+00:00"
+    "last_success_at": "2026-12-10T14:44:57.535103+00:00"
   }
 }
