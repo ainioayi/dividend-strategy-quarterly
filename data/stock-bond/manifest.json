@@ -1,6 +1,6 @@
 {
   "requested_as_of": "2026-12-09",
-  "downloaded_at_utc": "2026-12-09T11:51:48.665180+00:00",
+  "downloaded_at_utc": "2026-12-10T01:39:18.679888+00:00",
   "base_date": "2004-12-31",
   "stock": {
     "code": "H00300.CSI",
@@ -14,9 +14,9 @@
     "code": "885007.WI",
     "name": "万得混合债券型二级基金指数",
     "basis": "第三方累计收益百分比加100，不是官方绝对收盘价",
-    "rows": 5562,
+    "rows": 5563,
     "first": "2003-12-31",
-    "last": "2026-12-08",
+    "last": "2026-12-09",
     "precision_pp": 0.01
   },
   "excluded_stock_nontrading_dates": [
@@ -52,8 +52,8 @@
         },
         "fields": "ts_code,trade_date,close"
       },
-      "raw_sha256": "1152cd0fe924a055456db71910848371491144fc14f947abdc367004978e0126",
-      "file_sha256": "31f33805c756b7563ab34581e4f9fc9e3c9f1cbb67c71874695d189a54e6932b"
+      "raw_sha256": "2dc1fa6223cf6e83f6cd4603fbb58df8fec6183738ae8e5d28a1b0b9b4af762b",
+      "file_sha256": "5601933854322eab0bd8bf1a8a940e6ae0044155f92c07ad45bb8b3eb4bf83a6"
     },
     {
       "file": "tushare-calendar-raw.json.gz",
@@ -68,8 +68,8 @@
         },
         "fields": "exchange,cal_date,is_open"
       },
-      "raw_sha256": "dd37572f7e3ef546d84f7de037070ad33068d58a90a229619b7ed3b2db176738",
-      "file_sha256": "02d90e3498e945c88ea8a9a3721a0f3edcaaf9fcd31587c768b8f2f184bbe8d6"
+      "raw_sha256": "83696c8d118fb94d8e709a02573803ebcdc26b1762254a11d6469186faaff9f4",
+      "file_sha256": "82f897729032f5e87bf9e80f1a613422131a58882ffa0e6e1d8c839b4434cef2"
     },
     {
       "file": "885007-basic-raw.json.gz",
@@ -103,19 +103,19 @@
         "version": "2.5.9",
         "ss": ""
       },
-      "raw_sha256": "1d3dee73c7571661c0480ecaa11a007db6f71ed8ed477c7398e9cd7841d43446",
-      "file_sha256": "9ff2a14b84fd704a4a421c1662da4a31a6afe8ee3e753f612a581df4b702bea2"
+      "raw_sha256": "cf6b7d98753db93874425c5a7e9f5baf02f3fefa1c88b433f082868f2876a1fa",
+      "file_sha256": "e7e8612108132075e04815bf8b16e3ce5e7aef56a2b6173edc56f5d11ba86c97"
     }
   ],
   "normalized_sha256": {
     "stock.csv": "aeb1f7a8aa16144615cdf8170485aad8329a3ef700bb481e317887f80de82aa3",
-    "bond.csv": "b85960693b94b48591b70f50a2eedfb64f20a004a1c8af3b3d795646929444cd"
+    "bond.csv": "4e1adf0cc2e49d63b1c46b54c1f2089de698440bf70893d818cb70eae876be22"
   },
   "stock_supplement": {
     "provider": "Tushare",
     "stock_code": "H00300.CSI",
     "status": "applied",
     "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-    "last_success_at": "2026-12-09T11:51:46.013658+00:00"
+    "last_success_at": "2026-12-10T01:39:16.201775+00:00"
   }
 }
