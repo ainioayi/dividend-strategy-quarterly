@@ -1,6 +1,6 @@
 {
   "requested_as_of": "2026-12-11",
-  "downloaded_at_utc": "2026-12-11T15:35:21.683027+00:00",
+  "downloaded_at_utc": "2026-12-12T04:25:26.168438+00:00",
   "base_date": "2004-12-31",
   "stock": {
     "code": "H00300.CSI",
@@ -52,8 +52,8 @@
         },
         "fields": "ts_code,trade_date,close"
       },
-      "raw_sha256": "a70ed3890e0be2b43a65b20f129543a9e0a3f70dd770d254061403c853469a27",
-      "file_sha256": "8e25b13b058c7c11aeb3ef6f9835ad3ec54c885c7a4b6bb2c490b5cc1c100501"
+      "raw_sha256": "1f9741659d03f35ec9cc2a0fd6ef6b73b33be696b332df092f006dcf328604c2",
+      "file_sha256": "70e7ad357fa3a8895e88f40da8a0da4b32d83c1700b2a1ba92eefe09518f13f0"
     },
     {
       "file": "tushare-calendar-raw.json.gz",
@@ -68,8 +68,8 @@
         },
         "fields": "exchange,cal_date,is_open"
       },
-      "raw_sha256": "594adc240e810f6777dfb0b90a3fd1f0b81cbf4c6ffb6da9d51ec468f60e3362",
-      "file_sha256": "2ab5d83b9143b26e169c98cd59723beada7f5e6059b0b9004e7b5b94f32c0d14"
+      "raw_sha256": "7bd0e7c945b1db3e1ed08c196d86682cd3a9f3839822f0d0a893ecfe29bbe17b",
+      "file_sha256": "37ffa15dd5df443f70b129cddbe9041412c70a980e8f70ae880dbe084c09712c"
     },
     {
       "file": "885007-basic-raw.json.gz",
@@ -116,6 +116,6 @@
     "stock_code": "H00300.CSI",
     "status": "applied",
     "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-    "last_success_at": "2026-12-11T15:35:19.163331+00:00"
+    "last_success_at": "2026-12-12T04:25:24.091543+00:00"
   }
 }
