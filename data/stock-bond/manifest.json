@@ -1,6 +1,6 @@
 {
-  "requested_as_of": "2026-12-12",
-  "downloaded_at_utc": "2026-12-12T14:59:40.076303+00:00",
+  "requested_as_of": "2026-12-13",
+  "downloaded_at_utc": "2026-12-13T13:45:02.286567+00:00",
   "base_date": "2004-12-31",
   "stock": {
     "code": "H00300.CSI",
@@ -25,7 +25,7 @@
   "sources": [
     {
       "file": "h00300-raw.json.gz",
-      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00300&startDate=20041231&endDate=20261212",
+      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00300&startDate=20041231&endDate=20261213",
       "method": "GET",
       "body": null,
       "raw_sha256": "14131211dbb2207cd9ffae97ee1dabdf0471a2fd0637be8eea9c898edb744056",
@@ -33,7 +33,7 @@
     },
     {
       "file": "000300-raw.json.gz",
-      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20041231&endDate=20261212",
+      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20041231&endDate=20261213",
       "method": "GET",
       "body": null,
       "raw_sha256": "0988cb34b5309e35681f7dc79badc8566014957edccb9dcf1d08c9064d8a9ba9",
@@ -48,12 +48,12 @@
         "params": {
           "ts_code": "H00300.CSI",
           "start_date": "20261211",
-          "end_date": "20261212"
+          "end_date": "20261213"
         },
         "fields": "ts_code,trade_date,close"
       },
-      "raw_sha256": "d9fbd8371c400803450cb8e9d0c4bdbd82154d6be69997c4beff98cd35f1fe8d",
-      "file_sha256": "6c11bd331a63a8ea339ff3daec84f1a077081dd68cb33ebd3e1a7f9b27343e5c"
+      "raw_sha256": "a6b1f6dbfdee631e9927830862dc80d36d40e659711bfe596c94742da4cfa33d",
+      "file_sha256": "981eabef523bd5be4886964c9856c4c863f2ff0a1fd6330bd9956aa0f7ecd626"
     },
     {
       "file": "tushare-calendar-raw.json.gz",
@@ -64,12 +64,12 @@
         "params": {
           "exchange": "SSE",
           "start_date": "20261211",
-          "end_date": "20261212"
+          "end_date": "20261213"
         },
         "fields": "exchange,cal_date,is_open"
       },
-      "raw_sha256": "a46fc43747c5003c9846c8dd5e5c106a987f6a62d00047319252297315410013",
-      "file_sha256": "1b2e924d99bfb20691fc92243246a099a003aa7e5d9ffc40e0a3c9fbdc8ff1bd"
+      "raw_sha256": "7f901d594adb31beffd6e12181de776a734e44487b8dd424c22e813f7245bf3f",
+      "file_sha256": "554d6d45f2d55285659ef39f867e54f34dcef6c503e62e65fabceb5108c3ff0f"
     },
     {
       "file": "885007-basic-raw.json.gz",
@@ -83,8 +83,8 @@
         "version": "2.5.9",
         "ss": ""
       },
-      "raw_sha256": "71bd354bb9e18f86921ccd15244d4c5d74b604a1b6225b0040abf1faaf9a9f0e",
-      "file_sha256": "a1e97ff8038feeb930870625fd91b631437a916d0e7afacab7b4b9b040f86a94"
+      "raw_sha256": "165a999b9461aa061f5c1aec44df4f355038278c4f371a7a46606c157094c1ba",
+      "file_sha256": "b0effe67fc48c423f269a0c040fa962f49452710e731d6a6d0a772d769997448"
     },
     {
       "file": "885007-raw.json.gz",
@@ -116,6 +116,6 @@
     "stock_code": "H00300.CSI",
     "status": "applied",
     "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-    "last_success_at": "2026-12-12T14:59:37.860033+00:00"
+    "last_success_at": "2026-12-13T13:45:00.294257+00:00"
   }
 }
