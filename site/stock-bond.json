@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "requested_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T17:16:59.220691+00:00",
+  "generated_at": "2026-12-18T05:45:36.018735+00:00",
   "parameters": {
     "base_date": "2004-12-31",
     "cooldown_sessions": 126
   },
   "source_dates": {
     "stock_as_of": "2026-12-17",
-    "bond_as_of": "2026-12-16",
-    "checked_at": "2026-12-17T17:16:58.769786+00:00"
+    "bond_as_of": "2026-12-17",
+    "checked_at": "2026-12-18T05:45:35.490926+00:00"
   },
   "chart": {
     "dates": [
@@ -5346,7 +5346,8 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "stock": [
       1000.0,
@@ -10681,7 +10682,8 @@
       6013.65,
       6026.9,
       6016.46,
-      6023.07
+      6023.07,
+      6019.07
     ],
     "bond": [
       1000.0,
@@ -16016,6 +16018,7 @@
       4991.523772408417,
       4995.8106001558845,
       4998.148869836321,
+      4992.790335151988,
       4992.790335151988
     ]
   },
@@ -16423,7 +16426,7 @@
       "stock_code": "H00300.CSI",
       "status": "applied",
       "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-      "last_success_at": "2026-12-17T17:16:56.074335+00:00"
+      "last_success_at": "2026-12-18T05:45:32.845572+00:00"
     },
     "historical_availability_verified": false,
     "can_issue_buy_signal": false,
@@ -16436,10 +16439,10 @@
   },
   "audit": {
     "parameters_sha256": "629567642adabc4d9c1df5db5ca10f945b1abfd8394ed4ff8e1b2ead21dc7b88",
-    "manifest_sha256": "02dac8ee7767dcd4485f50aa0122ba95db03d42876ab5973e36c7ef80411992f",
+    "manifest_sha256": "3b0b7dd49f8dfeccd354be73f0e2f7915b8ecd2b817c2aae8494b2673ead3172",
     "input_sha256": {
       "stock.csv": "8cf5b611b4618fb8d822b5bf46562121269052787337afeb03acdf622efd314d",
-      "bond.csv": "a69d0f02ed7b67173ade79abb06f554e45bbea3352648e477617a0d95c995355"
+      "bond.csv": "5b476c757ee9df8b08e8289456f4b1682579c9ebc498702b03c49d014b7e34b2"
     },
     "missing_bond_dates": [
       "2026-05-18",
