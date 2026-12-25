@@ -1,14 +1,14 @@
 {
-  "requested_as_of": "2026-12-24",
-  "downloaded_at_utc": "2026-12-25T06:45:32.994458+00:00",
+  "requested_as_of": "2026-12-25",
+  "downloaded_at_utc": "2026-12-25T17:53:46.055345+00:00",
   "base_date": "2004-12-31",
   "stock": {
     "code": "H00300.CSI",
     "basis": "官方全收益收盘点位",
-    "rows": 5339,
+    "rows": 5340,
     "first": "2004-12-31",
-    "last": "2026-12-24",
-    "official_as_of": "2026-12-24"
+    "last": "2026-12-25",
+    "official_as_of": "2026-12-25"
   },
   "bond": {
     "code": "885007.WI",
@@ -25,19 +25,19 @@
   "sources": [
     {
       "file": "h00300-raw.json.gz",
-      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00300&startDate=20041231&endDate=20261224",
+      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00300&startDate=20041231&endDate=20261225",
       "method": "GET",
       "body": null,
-      "raw_sha256": "38cbf47ef2ade759db9f72395e3ea6a4ff790f119ed977dbfef1c21223833068",
-      "file_sha256": "22770d15e8755d54bebb6d3e6711e9284a104c0162ddc5f22c6796752561977e"
+      "raw_sha256": "0a1f89a975e39ff3092c49909282bb0ec43add00cbd7635cc6f18665e7565234",
+      "file_sha256": "5846e3abd947c98dd44efc436b4b2024156a3f36b4cfbe742560ec02400753c9"
     },
     {
       "file": "000300-raw.json.gz",
-      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20041231&endDate=20261224",
+      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20041231&endDate=20261225",
       "method": "GET",
       "body": null,
-      "raw_sha256": "4dfcd4ccaf7e55a99822027215d03b3c13fb935ff6eedc76d5662ed635e84b23",
-      "file_sha256": "bd4d72b2fb856615d13639bdbc60374d021de783bf57b9d53619e0bf9e6e144e"
+      "raw_sha256": "4528fbd35cb5f069a8e36bdf3ec72dfe60fa783836d30b2f8be9314a32e71641",
+      "file_sha256": "0b34a951d8041e22f40fab50adab5f41e32df470b950b5565052db340452b5d5"
     },
     {
       "file": "tushare-h00300-raw.json.gz",
@@ -47,13 +47,13 @@
         "api_name": "index_daily",
         "params": {
           "ts_code": "H00300.CSI",
-          "start_date": "20261224",
-          "end_date": "20261224"
+          "start_date": "20261225",
+          "end_date": "20261225"
         },
         "fields": "ts_code,trade_date,close"
       },
-      "raw_sha256": "27156fcb9332494580277113cc9695b75a29be6df9d2d545127d826ae62cd5c1",
-      "file_sha256": "b8dbf0dd8d39b952946bfd5f91f6eece969c1675f6280eb6f216d3f32df8abf9"
+      "raw_sha256": "65a7e9cb63d88dac31b712295b35ca56667caa1d4374fb6539fd48d3a1fcd1e2",
+      "file_sha256": "e8172a783be9faebf211a3193dcba0683d7d8d63f5d3a9656b5b707b21f37090"
     },
     {
       "file": "tushare-calendar-raw.json.gz",
@@ -63,13 +63,13 @@
         "api_name": "trade_cal",
         "params": {
           "exchange": "SSE",
-          "start_date": "20261224",
-          "end_date": "20261224"
+          "start_date": "20261225",
+          "end_date": "20261225"
         },
         "fields": "exchange,cal_date,is_open"
       },
-      "raw_sha256": "7d7c5f9a4b4e533cb0b907b8df249bf56b5654a381a3147215865c42a3496855",
-      "file_sha256": "35484373fefa2713ea9733240845bf220e38069435a23eaf41b216ed0b196721"
+      "raw_sha256": "fd92cb3f4318ef36849e2cf2f1662a7dd259175cc1838f0cb9f4b39d87ca6b69",
+      "file_sha256": "c8375ce1e310122984b6140a6dfd7aeb9266b5966046a59a5eeeb2bf5318b0ef"
     },
     {
       "file": "885007-basic-raw.json.gz",
@@ -108,7 +108,7 @@
     }
   ],
   "normalized_sha256": {
-    "stock.csv": "e635596df3b73ebf23ff71efb9f61a354e17b2cdab20c598e94c2e6f2f9e0ec8",
+    "stock.csv": "cb9f170175644cc213272430fd9b66eeacfe8dde2d182212ed4b52ab5bc0262c",
     "bond.csv": "25d93a8564c6d2d0695dbd57f4d023d16e2083c72e69cde478e232fa93adeb67"
   },
   "stock_supplement": {
@@ -116,6 +116,6 @@
     "stock_code": "H00300.CSI",
     "status": "applied",
     "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-    "last_success_at": "2026-12-25T06:45:30.923068+00:00"
+    "last_success_at": "2026-12-25T17:53:43.577774+00:00"
   }
 }
