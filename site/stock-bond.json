@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-25",
-  "requested_as_of": "2026-12-27",
-  "generated_at": "2026-12-28T07:13:22.742697+00:00",
+  "requested_as_of": "2026-12-28",
+  "generated_at": "2026-12-28T21:38:38.858260+00:00",
   "parameters": {
     "base_date": "2004-12-31",
     "cooldown_sessions": 126
   },
   "source_dates": {
-    "stock_as_of": "2026-12-25",
+    "stock_as_of": "2026-12-28",
     "bond_as_of": "2026-12-25",
-    "checked_at": "2026-12-28T07:13:22.270807+00:00"
+    "checked_at": "2026-12-28T21:38:38.425080+00:00"
   },
   "chart": {
     "dates": [
@@ -16444,7 +16444,7 @@
       "stock_code": "H00300.CSI",
       "status": "applied",
       "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-      "last_success_at": "2026-12-28T07:13:19.920710+00:00"
+      "last_success_at": "2026-12-28T21:38:35.421008+00:00"
     },
     "historical_availability_verified": false,
     "can_issue_buy_signal": false,
@@ -16457,9 +16457,9 @@
   },
   "audit": {
     "parameters_sha256": "629567642adabc4d9c1df5db5ca10f945b1abfd8394ed4ff8e1b2ead21dc7b88",
-    "manifest_sha256": "9d55d0bcf343be504b4ee1d7148d0cf649bb299080807f4a902bb3558460116e",
+    "manifest_sha256": "d1a15abecb4499ca137f0965f883627b8503e5b2adb0bdff0128c5ee2dffcd4e",
     "input_sha256": {
-      "stock.csv": "cb9f170175644cc213272430fd9b66eeacfe8dde2d182212ed4b52ab5bc0262c",
+      "stock.csv": "76862518c9e4fd489a159e23a4e9c4e4c471ec3abf757b0a1a6b9daed3194550",
       "bond.csv": "63813ba7d43a7afd954951e3ee729bb3b5433b4082208f0a5b87971aab3013b7"
     },
     "missing_bond_dates": [
