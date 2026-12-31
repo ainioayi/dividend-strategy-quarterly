@@ -1,6 +1,6 @@
 {
   "requested_as_of": "2026-12-30",
-  "downloaded_at_utc": "2026-12-30T18:38:52.742346+00:00",
+  "downloaded_at_utc": "2026-12-31T07:04:03.746027+00:00",
   "base_date": "2004-12-31",
   "stock": {
     "code": "H00300.CSI",
@@ -14,9 +14,9 @@
     "code": "885007.WI",
     "name": "万得混合债券型二级基金指数",
     "basis": "第三方累计收益百分比加100，不是官方绝对收盘价",
-    "rows": 5577,
+    "rows": 5578,
     "first": "2003-12-31",
-    "last": "2026-12-29",
+    "last": "2026-12-30",
     "precision_pp": 0.01
   },
   "excluded_stock_nontrading_dates": [
@@ -52,8 +52,8 @@
         },
         "fields": "ts_code,trade_date,close"
       },
-      "raw_sha256": "a43b3dfe51ff23449cc701960cc8a659ab99572ead4b617768ad95b105fef89d",
-      "file_sha256": "c0fdb74f28a3561af774579f355c522e224becf0fa9c04faac701ff2c5e4060b"
+      "raw_sha256": "6a2a26f0c50dec9e2e5a7542696ceaa79b8842c91b589b60bec92876af2754ec",
+      "file_sha256": "acbf0b1e9ea27b9aea3ed86f38b4792481d04b65b2db37398cb4f16e4cea9bd5"
     },
     {
       "file": "tushare-calendar-raw.json.gz",
@@ -68,8 +68,8 @@
         },
         "fields": "exchange,cal_date,is_open"
       },
-      "raw_sha256": "aaf61dffc50ada9fcf8163a20c4f146e7c67b3a8da4cc760b3754735bb9c79d0",
-      "file_sha256": "5a581cfdee2b88092ba634746d87cae75552c5af7bf80abf9b21f65fb53654ea"
+      "raw_sha256": "7f8e626d07195264f4577cd3f83b49ec930423f699947549b58540ae392acbf9",
+      "file_sha256": "c02fb1a708afcbd340f57796cb6db730eaaf9dce28c910fc8bfeb2fa15995f3c"
     },
     {
       "file": "885007-basic-raw.json.gz",
@@ -83,8 +83,8 @@
         "version": "2.5.9",
         "ss": ""
       },
-      "raw_sha256": "2521caf556cb6035b824f445771c289bbafbe853e823a1f727cce04949c4255d",
-      "file_sha256": "d1801d06890fd02d9a2dbb6e829e2e2ba0d97dd211ab462e4378b3b13cebfabf"
+      "raw_sha256": "cd7c74e0a6f6c56255058f70750c09497b8eeb0f64d2090a8dfe1c0115cb6a00",
+      "file_sha256": "c9eaac322dd5c4352eb52279bc5f40ae3b2f1d34c49bb5395c77cdb5ead283f1"
     },
     {
       "file": "885007-raw.json.gz",
@@ -103,19 +103,19 @@
         "version": "2.5.9",
         "ss": ""
       },
-      "raw_sha256": "bd2c26e95bd3ca80325327a9ab88cd55746ceaf6bf774ee2680a21ccedf2f1e1",
-      "file_sha256": "24f5b5133d6b7868cff55a42afaf289264931691898d04110931c88ce7ce847b"
+      "raw_sha256": "c0f5f326be5e41a36633d9b3bd8c10c81a4920ab79e1c1450a9aaa7b9bc1a0f0",
+      "file_sha256": "3106b3fd5d386253f8ebe86ab806416ca8ff405e8acf5edd1e90a8e5281c2fac"
     }
   ],
   "normalized_sha256": {
     "stock.csv": "682b98ee8953fa420f33089c475b7ecd5ea9b8793950fc60a81ff339991c984b",
-    "bond.csv": "4e8d11cd6bd239f5f1d9dc06017457a3eb3d5a364bfcb1185db65e8d94763038"
+    "bond.csv": "98d08bb9a72451844841e5050f77eb0f8c578220d84147a72aef66f8f1c5fb6c"
   },
   "stock_supplement": {
     "provider": "Tushare",
     "stock_code": "H00300.CSI",
     "status": "applied",
     "message": "中证官方历史保留原值，Tushare同代码与SSE日历核验后补充尾段。",
-    "last_success_at": "2026-12-30T18:38:49.883202+00:00"
+    "last_success_at": "2026-12-31T07:04:01.016942+00:00"
   }
 }
